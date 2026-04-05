@@ -1,10 +1,9 @@
 🇧🇷 Português | [🇺🇸 English](README.en.md)
 
 ---
+![Image](https://github.com/user-attachments/assets/141631bd-586c-45f7-aae1-e1e5ca31e1a1)
 
-# File Organizer
-
-Um script simples em Python para organizar automaticamente arquivos em pastas categorizadas com base na extensão.
+### Um script simples em Python para organizar automaticamente arquivos em pastas categorizadas com base na extensão.
 
 ---
 
