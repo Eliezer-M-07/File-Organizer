@@ -2,9 +2,9 @@
 
 ---
 
-# File Organizer
+![Image](https://github.com/user-attachments/assets/141631bd-586c-45f7-aae1-e1e5ca31e1a1)
 
-A simple Python script to automatically organize files into categorized folders based on their extension.
+### A simple Python script to automatically organize files into categorized folders based on their extension.
 
 ---
 
