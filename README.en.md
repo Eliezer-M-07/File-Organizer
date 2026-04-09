@@ -79,10 +79,22 @@ Organize the current folder:
 python file_organizer.py
 ```
 
+Create folder with custom name:
+
+```bash
+python file_organizer.py --name "My Folder Name"
+```
+
 Organize a specific folder:
 
 ```bash
-python file_organizer.py /path/to/folder
+python file_organizer.py --path /path/to/folder
+```
+
+Create folder with custom name and organize a specific folder:
+
+```bash
+python file_organizer.py --name "My Folder Name" --path /path/to/folder
 ```
 
 ---
@@ -91,8 +103,10 @@ python file_organizer.py /path/to/folder
 
 | Argument | Description |
 |----------|-------------|
-| `path` | Path of the folder to organize (optional) |
+| `--name` | Create folder with custom name (optional) |
+| `--path` | Path of the folder to organize (optional) |
 
+> If no folder name is provided, the script uses "My Archives".
 > If no path is provided, the script uses the current folder.
 
 ---

@@ -78,10 +78,22 @@ Organizar a pasta atual:
 python file_organizer.py
 ```
 
+Criar pasta com nome personalizado:
+
+```bash
+python file_organizer.py --name "Nome da minha pasta"
+```
+
 Organizar uma pasta específica:
 
 ```bash
-python file_organizer.py /caminho/da/pasta
+python file_organizer.py --path /caminho/da/pasta
+```
+
+Criar pasta com nome personalizado e organizar uma pasta específica:
+
+```bash
+python file_organizer.py --name "Nome da minha pasta" --path /caminho/da/pasta
 ```
 
 ---
@@ -90,8 +102,10 @@ python file_organizer.py /caminho/da/pasta
 
 | Argumento | Descrição |
 |-----------|-----------|
-| `path` | Caminho da pasta a ser organizada (opcional) |
+| `--name` | Criar pasta com nome personalizado (opcional) |
+| `--path` | Caminho da pasta a ser organizada (opcional) |
 
+> Se nenhum nome de pasta for fornecido, o script usará "My Archives".
 > Se nenhum caminho for informado, o script usa a pasta atual.
 
 ---

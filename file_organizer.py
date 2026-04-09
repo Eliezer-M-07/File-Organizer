@@ -15,8 +15,12 @@ def valid_path(value: str) -> Path:
 def parse_args():
     parser = argparse.ArgumentParser(description="Organize files into categories.")
     parser.add_argument(
-        "path",
-        nargs="?",
+        "--name",
+        default="My Archives",
+        help="Name of the folder to organize files into (default: 'My Archives')"
+    )
+    parser.add_argument(
+        "--path",
         default=Path.cwd(),
         type=valid_path,
         help="Path of the folder to organize (default: current folder)"
@@ -37,11 +41,11 @@ categories = {
 }
 
 
-def organize_files(actual_path: Path) -> None:
+def organize_files(folder_name: str, actual_path: Path) -> None:
     counter = 0
     others_counter = 0
 
-    archive_dir = actual_path / "My Archives"
+    archive_dir = actual_path / folder_name
     archive_dir.mkdir(exist_ok=True)
 
     for dir_name in list(categories.keys()) + ["Others"]:
@@ -84,11 +88,11 @@ def organize_files(actual_path: Path) -> None:
     if counter == 0:
         print("No files were found to organize.")
     else:
-        print(f"{counter} files have been organized in 'My Archives' folder.")
+        print(f"{counter} files have been organized in '{folder_name}' folder.")
         if others_counter > 0:
             print(f"{others_counter} files were moved to the 'Others' category.")
 
 
 if __name__ == "__main__":
     args = parse_args()
-    organize_files(args.path)
+    organize_files(args.name, args.path)
