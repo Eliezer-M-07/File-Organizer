@@ -105,7 +105,7 @@ python file_organizer.py --name "Nome da minha pasta" --path /caminho/da/pasta
 | `--name` | Criar pasta com nome personalizado (opcional) |
 | `--path` | Caminho da pasta a ser organizada (opcional) |
 
-> Se nenhum nome de pasta for fornecido, o script usará "My Archives".
+> Se nenhum nome de pasta for fornecido, o script usará "My Archives".  
 > Se nenhum caminho for informado, o script usa a pasta atual.
 
 ---

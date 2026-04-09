@@ -106,7 +106,7 @@ python file_organizer.py --name "My Folder Name" --path /path/to/folder
 | `--name` | Create folder with custom name (optional) |
 | `--path` | Path of the folder to organize (optional) |
 
-> If no folder name is provided, the script uses "My Archives".
+> If no folder name is provided, the script uses "My Archives".  
 > If no path is provided, the script uses the current folder.
 
 ---
